@@ -59,8 +59,8 @@ The app is not in an app store. You install its file (APK) yourself, once; after
 
 | Your device | File to download |
 | --- | --- |
-| TV, TV box, Fire TV | [lumiertv-1.0.5.apk](https://github.com/lumiertv-dev/lumiertv-android/releases/download/v1.0.5/lumiertv-1.0.5.apk) |
-| Phone or tablet | [lumiertv-1.0.5_phone.apk](https://github.com/lumiertv-dev/lumiertv-android/releases/download/v1.0.5/lumiertv-1.0.5_phone.apk) |
+| TV, TV box, Fire TV | [lumiertv-1.0.6.apk](https://github.com/lumiertv-dev/lumiertv-android/releases/download/v1.0.6/lumiertv-1.0.6.apk) |
+| Phone or tablet | [lumiertv-1.0.6_phone.apk](https://github.com/lumiertv-dev/lumiertv-android/releases/download/v1.0.6/lumiertv-1.0.6_phone.apk) |
 
 ### On a phone or tablet
 
@@ -73,7 +73,7 @@ The app is not in an app store. You install its file (APK) yourself, once; after
 
 1. On the TV, open the app store and install a downloader app, for example **Downloader** by AFTVnews.
 2. Open it and type this address:
-   `https://github.com/lumiertv-dev/lumiertv-android/releases/download/v1.0.5/lumiertv-1.0.5.apk`
+   `https://github.com/lumiertv-dev/lumiertv-android/releases/download/v1.0.6/lumiertv-1.0.6.apk`
 3. When the download is ready, choose **Install**.
 4. The first time, the TV asks whether the downloader app may install apps. Open the setting it offers, switch
    the downloader app on, go back and choose **Install** again.
@@ -95,7 +95,7 @@ If there is a newer version than the one in the address, the app offers it to yo
 
 ## Updates
 
-The app looks for a newer version once a day and shows what's new. Choose **Update now** and it downloads and
+The app looks for a newer version each time you open it and shows what's new. Choose **Update now** and it downloads and
 checks the new version; then confirm Android's own question. Your playlists, favourites and settings stay.
 You can also look yourself: **Settings > About > Check for updates**.
 
@@ -127,7 +127,7 @@ You can also look yourself: **Settings > About > Check for updates**.
 * Your playlists and passwords stay on your device, passwords and links are stored encrypted.
 * The app has no ads of its own, no accounts and no usage statistics.
 * It connects to your provider; to TMDB for movie information; to OpenSubtitles.com when you look for
-  subtitles; to YouTube when you press "Trailer" (YouTube may show ads there); to its update page once a day,
+  subtitles; to YouTube when you press "Trailer" (YouTube may show ads there); to its update page when you open the app,
   and to GitHub to download an update; and to its phone setup service only while you use "Use my phone" or
   "Send to support" (both end-to-end encrypted).
 
