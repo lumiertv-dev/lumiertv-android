@@ -59,8 +59,8 @@ The app is not in an app store. You install its file (APK) yourself, once; after
 
 | Your device | File to download |
 | --- | --- |
-| TV, TV box, Fire TV | [lumiertv-1.0.6.apk](https://github.com/lumiertv-dev/lumiertv-android/releases/download/v1.0.6/lumiertv-1.0.6.apk) |
-| Phone or tablet | [lumiertv-1.0.6_phone.apk](https://github.com/lumiertv-dev/lumiertv-android/releases/download/v1.0.6/lumiertv-1.0.6_phone.apk) |
+| TV, TV box, Fire TV | [lumiertv-1.0.7.apk](https://github.com/lumiertv-dev/lumiertv-android/releases/download/v1.0.7/lumiertv-1.0.7.apk) |
+| Phone or tablet | [lumiertv-1.0.7_phone.apk](https://github.com/lumiertv-dev/lumiertv-android/releases/download/v1.0.7/lumiertv-1.0.7_phone.apk) |
 
 ### On a phone or tablet
 
@@ -73,7 +73,7 @@ The app is not in an app store. You install its file (APK) yourself, once; after
 
 1. On the TV, open the app store and install a downloader app, for example **Downloader** by AFTVnews.
 2. Open it and type this address:
-   `https://github.com/lumiertv-dev/lumiertv-android/releases/download/v1.0.6/lumiertv-1.0.6.apk`
+   `https://github.com/lumiertv-dev/lumiertv-android/releases/download/v1.0.7/lumiertv-1.0.7.apk`
 3. When the download is ready, choose **Install**.
 4. The first time, the TV asks whether the downloader app may install apps. Open the setting it offers, switch
    the downloader app on, go back and choose **Install** again.
